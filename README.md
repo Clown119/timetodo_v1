@@ -6,7 +6,7 @@
 
 | 版本 | 标签 | APK | 大小 | SHA-256 |
 |---|---|---|---|---|
-| 1.0.0+0 | `v1.0.0` | [TimeTodo-1.0.0+0-debug.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0%2B0-debug.apk) | 20,405,560 B | `40C0E18F6E0B19B760D4873FACE7CF036B6F60D37E3E1D6A6BF8665AB5DAE3B2` |
+| 1.0.0+0 | `v1.0.0` | [TimeTodo-1.0.0+0-debug.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0+0-debug.apk) | 20,405,560 B | `40C0E18F6E0B19B760D4873FACE7CF036B6F60D37E3E1D6A6BF8665AB5DAE3B2` |
 
 - 发布页：https://github.com/Clown119/timetodo_v1/releases/tag/v1.0.0
 - 安装包为 **debug 签名**，仅本地验证；正式分发前请替换为正式签名的 release 构建。
@@ -49,7 +49,7 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
   "assets": [
     {
       "name": "TimeTodo-1.0.0+0-debug.apk",
-      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0%2B0-debug.apk",
+      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0+0-debug.apk",
       "size": 20405560,
       "sha256": "40c0e18f6e0b19b760d4873face7cf036b6f60d37e3e1d6a6bf8665ab5dae3b2"
     }
