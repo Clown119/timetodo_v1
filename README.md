@@ -6,7 +6,8 @@
 
 | 版本 | 标签 | APK | 大小 | SHA-256 |
 |---|---|---|---|---|
-| **1.7.0+8**（release 签名） | `v1.7.0` | [TimeTodo-1.7.0+8-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.7.0/TimeTodo-1.7.0+8-release.apk) | 13,190,665 B | `E757CE45385642AA57D43B1C38B18797E581F0F9BF9DA7F9E49BD4F6D76A258B` |
+| **1.8.0+9**（release 签名） | `v1.8.0` | [TimeTodo-1.8.0+9-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.8.0/TimeTodo-1.8.0+9-release.apk) | 13,207,049 B | `77B9A31601B13CCF7C1D0790CC3886CD4BDC2672F1120249FF533508A0ED05E6` |
+| 1.7.0+8（release 签名） | `v1.7.0` | [TimeTodo-1.7.0+8-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.7.0/TimeTodo-1.7.0+8-release.apk) | 13,190,665 B | `E757CE45385642AA57D43B1C38B18797E581F0F9BF9DA7F9E49BD4F6D76A258B` |
 | 1.6.0+7（release 签名） | `v1.6.0` | [TimeTodo-1.6.0+7-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.6.0/TimeTodo-1.6.0+7-release.apk) | 13,190,661 B | `7F19F357E7998A37BE898459B47F54CBC78123A3975EA5978403869385DE2502` |
 | 1.5.0+6（release 签名） | `v1.5.0` | [TimeTodo-1.5.0+6-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.5.0/TimeTodo-1.5.0+6-release.apk) | 13,190,661 B | `637969890DBBB126649DCBCB953C987E00D21DF934F505FDAF00CAE0DAE62A9D` |
 | 1.4.0+5（release 签名） | `v1.4.0` | [TimeTodo-1.4.0+5-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.4.0/TimeTodo-1.4.0+5-release.apk) | 13,174,281 B | `7CFB90B4410A5368B62716600C288A5BF8F976D474FE6A9128CE793DDE0980A7` |
@@ -16,9 +17,9 @@
 | 1.0.1+1（release 签名） | `v1.0.1` | [TimeTodo-1.0.1+1-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.1/TimeTodo-1.0.1+1-release.apk) | 13,174,277 B | `5A83293D5A10C30B863615C4075CDC8D540A10CA907D20ED87042938B1FB4483` |
 | 1.0.0+0（release 签名，基线） | `v1.0.0` | [TimeTodo-1.0.0-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0-release.apk) | 13,174,277 B | `D2D582B8C997ED2198B72FF7F83889CF1BAB34F1C04365655278C88084FC73EC` |
 
-- 最新发布页：https://github.com/Clown119/timetodo_v1/releases/tag/v1.7.0
-- **签名**：release 签名（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。1.0.0 / 1.0.1 / 1.1.0 / 1.2.0 / 1.3.0 / 1.4.0 / 1.5.0 / 1.6.0 / 1.7.0 同一签名，可相互升级。
-- 1.7.0+8 为 B4 子集（实际用时修订 + 修订历史）；1.6.0 最近搜索；1.5.0 安全修复；1.4.0 CSV 导出；1.3.0 完整性只读；1.2.0 计时记录；1.1.0 复制今日清单；其余 B 项未开始。
+- 最新发布页：https://github.com/Clown119/timetodo_v1/releases/tag/v1.8.0
+- **签名**：release 签名（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。1.0.0 / 1.0.1 / 1.1.0 / 1.2.0 / 1.3.0 / 1.4.0 / 1.5.0 / 1.6.0 / 1.7.0 / 1.8.0 同一签名，可相互升级。
+- 1.8.0+9 为 B7 子集（模板复制、重命名）；1.7.0 实际用时修订；1.6.0 最近搜索；1.5.0 安全修复；1.4.0 CSV 导出；1.3.0 完整性只读；1.2.0 计时记录；1.1.0 复制今日清单；其余 B 项未开始。
 - 旧的 1.0.0 debug 签名基线需卸载一次后才能安装 release 签名包；此后升级沿用同一签名。release 构建不带 debug 演示种子，首次启动为空库。
 - 已知边界：OEM/ColorOS 真机桌面角标实际显示未验证；旧 1.0.0 debug 安装需一次性卸载。
 
@@ -30,7 +31,7 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 
 - App“我的 → 检查更新 → 更新源”预填此地址；留空恢复默认；可覆盖为其它 HTTPS update.json。
 - 主清单失败时回退 `https://api.github.com/repos/Clown119/timetodo_v1/releases?per_page=100` → `/releases/latest`。
-- 当前 manifest 为 `1.7.0` / versionCode 9；1.6.0 及更早 release 用户检查更新可发现 1.7.0 并升级。
+- 当前 manifest 为 `1.8.0` / versionCode 10；1.7.0 及更早 release 用户检查更新可发现 1.8.0 并升级。
 
 ## 发布新版本流程
 
@@ -45,17 +46,17 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 ```json
 {
   "schema": 1,
-  "version": "1.7.0",
-  "versionCode": 9,
-  "notesMarkdown": "TimeTodo 1.7.0+8 — B4 子集：已完成任务“实际用时修订”。\n\n- 新增：已完成任务详情“实际用时与修订”卡片 → “修订实际用时” → 对话框输入 0–1440 的整数分钟 → 保存；当前实际用时与统计按最新值显示。\n- 修订历史：每次保存保留“原 X分钟 → Y分钟 + 时间”记录，存于设置 JSON 的 durationRevisions（settings 表；旧备份/旧数据库缺省为空，无需 DB schema 升版）；本次修订的原始值可为“未计时”。\n- 输入校验 0–1440 整数分钟；非已完成任务不能修订；保存失败时数据不修改并提示。\n- 验证：JVM 310 tests / 0 failures / 22 suites（新增 DurationRevisionLogTest 3 项）；connected 58 tests / 0 failures（含 40 条 Compose UI e2e，新增 DurationRevisionUiTest：晨间复盘 17分钟 → 修订 40分钟 → 修订记录 1 “原 17分钟 → 40分钟” + 当前 40分钟）。\n- 兼容：保留 1.6.0 最近搜索等全部功能；1.6.0+7 → 1.7.0+8 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.7.0+8-release.apk`，13,190,665 B；SHA-256：`e757ce45385642aa57d43b1c38b18797e581f0f9bf9da7f9e49bd4f6d76a258b`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复）、B7（最近搜索）；回收站/操作历史、子任务/标签/优先级/批量、选择性/加密备份、AI 等其余 B 项未开始。",
-  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.7.0",
-  "publishedAt": "2026-12-28T21:50:05Z",
+  "version": "1.8.0",
+  "versionCode": 10,
+  "notesMarkdown": "TimeTodo 1.8.0+9 — B7 子集：任务模板管理增强（复制、重命名）。\n\n- 新增：任务模板列表每项增加“复制模板”与“重命名模板”按钮；原“删除模板”保留。\n- 复制：新模板名称自动生成“原名称 副本”，若冲突则“副本 2 / 副本 3…”（最多 60 字符）；复制全部字段并生成新 id，可独立重命名/删除。\n- 重命名：对话框修改名称（trim，1–60 字符；空白/超长提示不保存）；保存后列表即时更新，QuickAdd 套用模板仍正常。\n- 验证：JVM 312 tests / 0 failures / 23 suites（新增 TemplateNamesTest 2 项）；connected 59 tests / 0 failures（含 41 条 Compose UI e2e，新增 TemplateManageUiTest：共 2 个模板 → 复制“周会准备 副本”→ 重命名“E2E 管理模板”→ 再复制“E2E 管理模板 副本”→ 删除副本回到 3 个）。\n- 兼容：保留 1.7.0 用时修订等全部功能；无数据库 schema 变化；1.7.0+8 → 1.8.0+9 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.8.0+9-release.apk`，13,207,049 B；SHA-256：`77b9a31601b13ccf7c1d0790cc3886cd4bdc2672f1120249ff533508a0ed05e6`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复）、B7（最近搜索、模板复制/重命名）；回收站/操作历史、子任务/标签/优先级/批量、选择性/加密备份、AI 等其余 B 项未开始。",
+  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.8.0",
+  "publishedAt": "2026-12-28T22:31:25Z",
   "assets": [
     {
-      "name": "TimeTodo-1.7.0+8-release.apk",
-      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.7.0/TimeTodo-1.7.0+8-release.apk",
-      "size": 13190665,
-      "sha256": "e757ce45385642aa57d43b1c38b18797e581f0f9bf9da7f9e49bd4f6d76a258b"
+      "name": "TimeTodo-1.8.0+9-release.apk",
+      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.8.0/TimeTodo-1.8.0+9-release.apk",
+      "size": 13207049,
+      "sha256": "77b9a31601b13ccf7c1d0790cc3886cd4bdc2672f1120249ff533508a0ed05e6"
     }
   ]
 }
@@ -64,9 +65,9 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 ## 校验与复现
 
 ```powershell
-(Get-FileHash .\TimeTodo-1.7.0+8-release.apk -Algorithm SHA256).Hash
+(Get-FileHash .\TimeTodo-1.8.0+9-release.apk -Algorithm SHA256).Hash
 # 期望（小写）
-e757ce45385642aa57d43b1c38b18797e581f0f9bf9da7f9e49bd4f6d76a258b
+77b9a31601b13ccf7c1d0790cc3886cd4bdc2672f1120249ff533508a0ed05e6
 ```
 
-2026-12-29 · TimeTodo 1.7.0+8（B4 子集：实际用时修订）。
+2026-12-29 · TimeTodo 1.8.0+9（B7 子集：模板管理增强）。
