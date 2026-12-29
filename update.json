@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "1.17.0",
-  "versionCode": 19,
-  "notesMarkdown": "TimeTodo 1.17.0+18 — B2 子集：任务列表按标签筛选。\n\n- 新增：任务页在状态筛选下增加“标签筛选”行（仅当存在标签时显示）：`全部标签` + 每个标签 Pill（截断长标签显示？否，完整标签；最多任务标签 20 字符）；点击按标签缩小任务列表与各状态计数。\n- 行为：`TaskTags.filter` 按标签（忽略大小写）筛选任务；选中标签后“全部/待办/已完成/已取消/已跳过”计数与“已加载 X / 共 Y 条”都按该标签范围计算；再叠加状态筛选；“全部标签”恢复全部；标签筛选为会话内状态（不持久化）；左右滑动切换状态筛选仍可用。\n- 验证：JVM 337 tests / 0 failures / 31 suites（TaskTagsTest 新增 filter 用例）；connected 68 tests / 0 failures（含 50 条 Compose UI e2e，新增 TaskTagFilterUiTest：给读几页《置身事内》加“阅读”→ 回任务页 → 标签筛选“阅读”→ 已加载 1/共1 + 读几页 + 写产品周报不在列表 → “全部标签”→ 11/11 + 写产品周报）。\n- 兼容：保留 1.16.0 标签搜索等全部功能；无 schema 变化；1.16.0+17 → 1.17.0+18 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.17.0+18-release.apk`，13,256,197 B；SHA-256：`3e2349782ac099779ee5999c18348a48c818e467348cccf709eac462b7878429`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务、优先级、标签、标签搜索、标签筛选）；回收站/操作历史、批量操作、选择性/加密备份、AI 等其余 B 项未开始。",
-  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.17.0",
-  "publishedAt": "2026-12-29T02:32:24Z",
+  "version": "1.18.0",
+  "versionCode": 20,
+  "notesMarkdown": "TimeTodo 1.18.0+19 — B2 子集：任务列表批量操作（完成 / 删除）。\n\n- 新增：任务页头部“批量”进入选择模式 → 点任务多选（TaskRow 显示空心/实心选择圈；标题变为“已选 N 项”）→ “全选 / 退出”；已选时显示“完成所选”“删除所选”。\n- 批量完成：仅支持待办（PENDING）任务（所选含其他状态提示不执行）；走与单任务相同的 TaskEngine COMPLETE；一次可撤销提交；成功提示“已完成 N 项任务 + 撤销”。\n- 批量删除：所选含进行中/暂停任务时拒绝；确认对话框“删除所选任务？”→“确认删除”；一次可撤销提交，删除任务及计时记录，并清理子任务/优先级/标签；成功提示“已删除 N 项任务 + 撤销”。\n- 选择模式为会话内状态；切换状态/标签筛选时自动把已选裁剪到当前可见集合；全选选中当前筛选结果；无 schema 变化。\n- 验证：JVM 337 tests / 0 failures / 31 suites；connected 69 tests / 0 failures（含 51 条 Compose UI e2e，新增 TaskBatchUiTest：选 读几页+给家里 → 完成所选 → 已完成 8 → 再选 准备下午+给设计稿 → 删除所选 → 确认 → 9/9；DB 校验状态/数量）。\n- 兼容：保留 1.17.0 标签筛选等全部功能；1.17.0+18 → 1.18.0+19 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.18.0+19-release.apk`，13,256,197 B；SHA-256：`884732f61274c93e4e4deed3e4286cb90e87438909acb35dc81387cd827d14b0`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务、优先级、标签、标签搜索、标签筛选、批量完成/删除）；回收站/操作历史、选择性/加密备份、AI 等其余 B 项未开始。",
+  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.18.0",
+  "publishedAt": "2026-12-29T03:04:46Z",
   "assets": [
     {
-      "name": "TimeTodo-1.17.0+18-release.apk",
-      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.17.0/TimeTodo-1.17.0+18-release.apk",
+      "name": "TimeTodo-1.18.0+19-release.apk",
+      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.18.0/TimeTodo-1.18.0+19-release.apk",
       "size": 13256197,
-      "sha256": "3e2349782ac099779ee5999c18348a48c818e467348cccf709eac462b7878429"
+      "sha256": "884732f61274c93e4e4deed3e4286cb90e87438909acb35dc81387cd827d14b0"
     }
   ]
 }
