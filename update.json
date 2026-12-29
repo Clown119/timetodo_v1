@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "version": "1.14.0",
-  "versionCode": 16,
-  "notesMarkdown": "TimeTodo 1.14.0+15 — B2 子集：任务优先级（高 / 普通 / 低）。\n\n- 新增：任务详情“优先级”卡片 → 高 / 普通 / 低 三档 Pill；点击即保存并 Snackbar “优先级已设为 高/普通/低”；当前优先级高亮。\n- 排序：任务页在原有 TaskOrder 基础上按优先级稳定排序（高 → 普通 → 低；同等级保持原顺序）；普通不存条目（默认空）。\n- 存储：`TaskPriority`（0 低 / 1 普通 / 2 高；level/label/isSet/set/removeTask/sorted/levelsHighToLow）；`AppSettings.taskPriorities: Map<taskId,Int>` 存入 settings JSON key `taskPriorities`（旧库/旧备份缺省空，无 schema 升版）；删除任务时同步清理其优先级；仅非普通条目落盘（≤500）。\n- 验证：JVM 330 tests / 0 failures / 29 suites（新增 TaskPriorityTest 3 项）；connected 65 tests / 0 failures（含 47 条 Compose UI e2e，新增 TaskPriorityUiTest：读几页《置身事内》→ 高 → 持久化校验 → 返回任务页高优先级排到“写产品周报”前 → 再开详情改普通 → 条目清除）。\n- 兼容：保留 1.13.0 子任务等全部功能；1.13.0+14 → 1.14.0+15 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.14.0+15-release.apk`，13,239,813 B；SHA-256：`6e8d41449d8fe04c70e5433dc6b24ea63b5f271e25ff28b1c98da10daaea7610`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务、优先级）；回收站/操作历史、标签/批量、选择性/加密备份、AI 等其余 B 项未开始。",
-  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.14.0",
-  "publishedAt": "2026-12-29T01:06:59Z",
+  "version": "1.15.0",
+  "versionCode": 17,
+  "notesMarkdown": "TimeTodo 1.15.0+16 — B2 子集：任务标签。\n\n- 新增：任务详情“标签”卡片 —— “添加标签”对话框（名称 1–20 字符，trim）、标签 Pill 展示、点击标签（“标签 ×”）移除；空态提示；Snackbar “已添加标签/已移除标签”。\n- 规则：忽略大小写去重；每任务最多 8 个、总计 500 个；重复/超上限/非法标题提示不保存；删除任务同步清理其标签。\n- 存储：`TaskTags` 纯函数；`AppSettings.taskTags: Map<taskId, List<String>>` 存入 settings JSON key `taskTags`（旧库/旧备份缺省空，无 schema 升版）。本轮标签用于详情内管理/展示，不改变搜索与任务列表筛选。\n- 验证：JVM 333 tests / 0 failures / 30 suites（新增 TaskTagsTest 3 项：normalize/forTask、add 去重与上限、remove/removeForTask）；connected 66 tests / 0 failures（含 48 条 Compose UI e2e，新增 TaskTagsUiTest：读几页《置身事内》→ 添加“阅读”→ 持久化 → 重复“阅读”报“这个标签已存在”→ 点击“阅读 ×”移除 → 空态 + 条目清除）。\n- 兼容：保留 1.14.0 优先级等全部功能；1.14.0+15 → 1.15.0+16 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.15.0+16-release.apk`，13,239,813 B；SHA-256：`95d7ef07d8b6692515d25b1d98b4de6a9e80aa11356a726cf88a51d072423adb`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务、优先级、标签）；回收站/操作历史、批量操作、选择性/加密备份、AI 等其余 B 项未开始。",
+  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.15.0",
+  "publishedAt": "2026-12-29T01:26:13Z",
   "assets": [
     {
-      "name": "TimeTodo-1.14.0+15-release.apk",
-      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.14.0/TimeTodo-1.14.0+15-release.apk",
+      "name": "TimeTodo-1.15.0+16-release.apk",
+      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.15.0/TimeTodo-1.15.0+16-release.apk",
       "size": 13239813,
-      "sha256": "6e8d41449d8fe04c70e5433dc6b24ea63b5f271e25ff28b1c98da10daaea7610"
+      "sha256": "95d7ef07d8b6692515d25b1d98b4de6a9e80aa11356a726cf88a51d072423adb"
     }
   ]
 }
