@@ -6,7 +6,8 @@
 
 | 版本 | 标签 | APK | 大小 | SHA-256 |
 |---|---|---|---|---|
-| **1.13.0+14**（release 签名） | `v1.13.0` | [TimeTodo-1.13.0+14-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.13.0/TimeTodo-1.13.0+14-release.apk) | 13,239,813 B | `D7B7D790EEE08F7113646C843CEEC6DD9A10B0DA5C12670DEC41EE8E14B428B9` |
+| **1.14.0+15**（release 签名） | `v1.14.0` | [TimeTodo-1.14.0+15-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.14.0/TimeTodo-1.14.0+15-release.apk) | 13,239,813 B | `6E8D41449D8FE04C70E5433DC6B24EA63B5F271E25FF28B1C98DA10DAAEA7610` |
+| 1.13.0+14（release 签名） | `v1.13.0` | [TimeTodo-1.13.0+14-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.13.0/TimeTodo-1.13.0+14-release.apk) | 13,239,813 B | `D7B7D790EEE08F7113646C843CEEC6DD9A10B0DA5C12670DEC41EE8E14B428B9` |
 | 1.12.0+13（release 签名） | `v1.12.0` | [TimeTodo-1.12.0+13-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.12.0/TimeTodo-1.12.0+13-release.apk) | 13,223,429 B | `2DA4303DBBB1075B50335DAA99EFB92F6A5128B14813E3397A64A3F479F254C1` |
 | 1.11.0+12（release 签名） | `v1.11.0` | [TimeTodo-1.11.0+12-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.11.0/TimeTodo-1.11.0+12-release.apk) | 13,223,429 B | `A35E8631EB778E6391F7DE887FF342769AA9043F53481C644773455D79B2AAA2` |
 | 1.10.0+11（release 签名） | `v1.10.0` | [TimeTodo-1.10.0+11-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.10.0/TimeTodo-1.10.0+11-release.apk) | 13,207,045 B | `6D07CF43066ABC82307656826E7482D351831C0712F9791ADD102347F1AA4357` |
@@ -22,9 +23,9 @@
 | 1.0.1+1（release 签名） | `v1.0.1` | [TimeTodo-1.0.1+1-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.1/TimeTodo-1.0.1+1-release.apk) | 13,174,277 B | `5A83293D5A10C30B863615C4075CDC8D540A10CA907D20ED87042938B1FB4483` |
 | 1.0.0+0（release 签名，基线） | `v1.0.0` | [TimeTodo-1.0.0-release.apk](https://github.com/Clown119/timetodo_v1/releases/download/v1.0.0/TimeTodo-1.0.0-release.apk) | 13,174,277 B | `D2D582B8C997ED2198B72FF7F83889CF1BAB34F1C04365655278C88084FC73EC` |
 
-- 最新发布页：https://github.com/Clown119/timetodo_v1/releases/tag/v1.13.0
-- **签名**：release 签名（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。1.0.0 / 1.0.1 / 1.1.0 / 1.2.0 / 1.3.0 / 1.4.0 / 1.5.0 / 1.6.0 / 1.7.0 / 1.8.0 / 1.9.0 / 1.10.0 / 1.11.0 / 1.12.0 / 1.13.0 同一签名，可相互升级。
-- 1.13.0+14 为 B2 子集（任务子任务清单）；1.12.0 模板新建/编辑；1.11.0 备份保留配置；1.10.0 回顾摘要；1.9.0 分组用时；1.8.0 模板复制/重命名；1.7.0 实际用时修订；1.6.0 最近搜索；1.5.0 安全修复；1.4.0 CSV 导出；1.3.0 完整性只读；1.2.0 计时记录；1.1.0 复制今日清单；其余 B 项未开始。
+- 最新发布页：https://github.com/Clown119/timetodo_v1/releases/tag/v1.14.0
+- **签名**：release 签名（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。1.0.0 / 1.0.1 / 1.1.0 / 1.2.0 / 1.3.0 / 1.4.0 / 1.5.0 / 1.6.0 / 1.7.0 / 1.8.0 / 1.9.0 / 1.10.0 / 1.11.0 / 1.12.0 / 1.13.0 / 1.14.0 同一签名，可相互升级。
+- 1.14.0+15 为 B2 子集（任务优先级）；1.13.0 子任务；1.12.0 模板新建/编辑；1.11.0 备份保留配置；1.10.0 回顾摘要；1.9.0 分组用时；1.8.0 模板复制/重命名；1.7.0 实际用时修订；1.6.0 最近搜索；1.5.0 安全修复；1.4.0 CSV 导出；1.3.0 完整性只读；1.2.0 计时记录；1.1.0 复制今日清单；其余 B 项未开始。
 - 旧的 1.0.0 debug 签名基线需卸载一次后才能安装 release 签名包；此后升级沿用同一签名。release 构建不带 debug 演示种子，首次启动为空库。
 - 已知边界：OEM/ColorOS 真机桌面角标实际显示未验证；旧 1.0.0 debug 安装需一次性卸载。
 
@@ -36,7 +37,7 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 
 - App“我的 → 检查更新 → 更新源”预填此地址；留空恢复默认；可覆盖为其它 HTTPS update.json。
 - 主清单失败时回退 `https://api.github.com/repos/Clown119/timetodo_v1/releases?per_page=100` → `/releases/latest`。
-- 当前 manifest 为 `1.13.0` / versionCode 15；1.12.0 及更早 release 用户检查更新可发现 1.13.0 并升级。
+- 当前 manifest 为 `1.14.0` / versionCode 16；1.13.0 及更早 release 用户检查更新可发现 1.14.0 并升级。
 
 ## 发布新版本流程
 
@@ -51,17 +52,17 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 ```json
 {
   "schema": 1,
-  "version": "1.13.0",
-  "versionCode": 15,
-  "notesMarkdown": "TimeTodo 1.13.0+14 — B2 子集：任务子任务清单。\n\n- 新增：任务详情“子任务”卡片 —— 添加子任务（标题 1–100 字符）、完成/恢复（点击圆形勾选）、删除；显示“已完成 X / Y”；空态提示“还没有子任务；把大任务拆成小步骤。”。\n- 存储：Subtask（id/taskId/title/done/createdAt）序列化进 settings JSON key `subtasks`（旧库/旧备份缺省空，无 schema 升版）；每任务最多 30 个、总计 500 个、标题去首尾空格并校验；删除任务时同步清理其子任务。\n- 纯函数：`SubtaskList`（normalizeTitle/forTask/progress/add/toggle/remove/removeForTask）+ `SubtaskListTest` 3 项 JVM。\n- 验证：JVM 327 tests / 0 failures / 28 suites；connected 64 tests / 0 failures（含 46 条 Compose UI e2e，新增 SubtaskUiTest：读几页《置身事内》详情 → 添加“先列提纲”→ 已完成 0/1 → 完成 → 已完成 1/1 + 恢复按钮 → 删除回空态）。\n- 兼容：保留 1.12.0 模板编辑等全部功能；1.12.0+13 → 1.13.0+14 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.13.0+14-release.apk`，13,239,813 B；SHA-256：`d7b7d790eee08f7113646c843ceec6dd9a10b0da5c12670dec41ee8e14b428b9`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务）；回收站/操作历史、标签/优先级/批量、选择性/加密备份、AI 等其余 B 项未开始。",
-  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.13.0",
-  "publishedAt": "2026-12-29T00:48:36Z",
+  "version": "1.14.0",
+  "versionCode": 16,
+  "notesMarkdown": "TimeTodo 1.14.0+15 — B2 子集：任务优先级（高 / 普通 / 低）。\n\n- 新增：任务详情“优先级”卡片 → 高 / 普通 / 低 三档 Pill；点击即保存并 Snackbar “优先级已设为 高/普通/低”；当前优先级高亮。\n- 排序：任务页在原有 TaskOrder 基础上按优先级稳定排序（高 → 普通 → 低；同等级保持原顺序）；普通不存条目（默认空）。\n- 存储：`TaskPriority`（0 低 / 1 普通 / 2 高；level/label/isSet/set/removeTask/sorted/levelsHighToLow）；`AppSettings.taskPriorities: Map<taskId,Int>` 存入 settings JSON key `taskPriorities`（旧库/旧备份缺省空，无 schema 升版）；删除任务时同步清理其优先级；仅非普通条目落盘（≤500）。\n- 验证：JVM 330 tests / 0 failures / 29 suites（新增 TaskPriorityTest 3 项）；connected 65 tests / 0 failures（含 47 条 Compose UI e2e，新增 TaskPriorityUiTest：读几页《置身事内》→ 高 → 持久化校验 → 返回任务页高优先级排到“写产品周报”前 → 再开详情改普通 → 条目清除）。\n- 兼容：保留 1.13.0 子任务等全部功能；1.13.0+14 → 1.14.0+15 同一 release 签名升级。\n- 签名：release keystore（APK Signature Scheme v2），证书 DN `CN=TimeTodo, OU=Release, O=Clown119, L=Shanghai, ST=Shanghai, C=CN`，证书 SHA-256 `D7:EA:3B:F4:97:15:49:22:61:70:CC:FC:0C:B0:33:6A:B4:8D:EC:CF:B8:71:58:7C:C4:76:19:7F:83:40:15:39`。\n- 安装包：`TimeTodo-1.14.0+15-release.apk`，13,239,813 B；SHA-256：`6e8d41449d8fe04c70e5433dc6b24ea63b5f271e25ff28b1c98da10daaea7610`。\n\n说明：B 目前交付 B8（复制今日清单、CSV 导出）、B4（只读计时记录、实际用时修订）、B1（完整性只读检查、安全修复、备份保留配置）、B7（最近搜索、模板复制/重命名/新建/编辑）、B6（分组用时、回顾摘要）、B2（子任务、优先级）；回收站/操作历史、标签/批量、选择性/加密备份、AI 等其余 B 项未开始。",
+  "releaseUrl": "https://github.com/Clown119/timetodo_v1/releases/tag/v1.14.0",
+  "publishedAt": "2026-12-29T01:06:59Z",
   "assets": [
     {
-      "name": "TimeTodo-1.13.0+14-release.apk",
-      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.13.0/TimeTodo-1.13.0+14-release.apk",
+      "name": "TimeTodo-1.14.0+15-release.apk",
+      "url": "https://github.com/Clown119/timetodo_v1/releases/download/v1.14.0/TimeTodo-1.14.0+15-release.apk",
       "size": 13239813,
-      "sha256": "d7b7d790eee08f7113646c843ceec6dd9a10b0da5c12670dec41ee8e14b428b9"
+      "sha256": "6e8d41449d8fe04c70e5433dc6b24ea63b5f271e25ff28b1c98da10daaea7610"
     }
   ]
 }
@@ -70,9 +71,9 @@ https://raw.githubusercontent.com/Clown119/timetodo_v1/main/update.json
 ## 校验与复现
 
 ```powershell
-(Get-FileHash .\TimeTodo-1.13.0+14-release.apk -Algorithm SHA256).Hash
+(Get-FileHash .\TimeTodo-1.14.0+15-release.apk -Algorithm SHA256).Hash
 # 期望（小写）
-d7b7d790eee08f7113646c843ceec6dd9a10b0da5c12670dec41ee8e14b428b9
+6e8d41449d8fe04c70e5433dc6b24ea63b5f271e25ff28b1c98da10daaea7610
 ```
 
-2026-12-29 · TimeTodo 1.13.0+14（B2 子集：任务子任务清单）。
+2026-12-29 · TimeTodo 1.14.0+15（B2 子集：任务优先级）。
